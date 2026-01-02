@@ -19,6 +19,9 @@
 </head>
 
 <body>
+    <audio id="bgMusic" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
     <div id="wrapper">
         <div class="flag__birthday">
             <img src="./images/1.png" alt="" width="350" class="flag__left">
@@ -155,7 +158,13 @@
             </div>
         </div>
     </div>
-
+<script>
+document.addEventListener("click", function () {
+  const music = document.getElementById("bgMusic");
+  music.volume = 0.3;
+  music.play();
+}, { once: true });
+</script>
 </body>
 <script>
     let datetxt = "3 January";
